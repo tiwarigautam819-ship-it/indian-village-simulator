@@ -1,0 +1,29 @@
+{
+  "score": 90,
+  "issues": [
+    {
+      "type": "warning",
+      "message": "Title too short (15 chars). Aim for 50-60 characters."
+    },
+    {
+      "type": "warning",
+      "message": "Meta description too short (73 chars). Aim for 150-160 characters."
+    },
+    {
+      "type": "info",
+      "message": "No canonical URL specified"
+    }
+  ],
+  "passed": [
+    "Single H1 heading present",
+    "Open Graph meta tags present",
+    "Viewport meta tag present",
+    "Language attribute set"
+  ],
+  "meta": {
+    "title": "Delivery Kalesh",
+    "description": "Race your friends across Bengaluru, grab the parcel and deliver it first.",
+    "canonical": null,
+    "ogImage": "https://deliverykalesh.in/og.jpg"
+  }
+}
